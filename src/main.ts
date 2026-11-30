@@ -2045,7 +2045,10 @@ async function main() {
     voter = new PubsubVoter({
         helia,
         chains: chainClientFactory,
-        nameResolvers: makeNameResolvers()
+        nameResolvers: makeNameResolvers(),
+        // The resolvers report to `pubsub-voting:name-resolver:<key>` under pkc-js's own
+        // logger, so their lines sit in the same buffer as the rest of the node's.
+        logger: { instance: pkcInstance.logger }
     });
 
     /* Selection + voting UI wiring, BEFORE the (long) join below: overview rows are
