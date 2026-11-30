@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@bitsocial/bso-resolver": "0.0.10",
-    "@bitsocial/pubsub-voting": "0.7.12",
+    "@bitsocial/pubsub-voting": "0.7.15",
     "@chainsafe/libp2p-noise": "17.0.0",
     "@chainsafe/libp2p-yamux": "8.0.1",
     "@helia/bitswap": "4.0.20",
@@ -39,11 +39,11 @@
     "@libp2p/tcp": "11.0.32",
     "@libp2p/websockets": "10.1.25",
     "@multiformats/multiaddr": "13.0.3",
-    "@pkcprotocol/pkc-js": "0.0.138",
+    "@pkcprotocol/pkc-js": "0.0.167",
     "datastore-fs": "12.0.1",
     "helia": "7.1.16",
     "libp2p": "3.5.1",
-    "multiformats": "14.0.5",
+    "multiformats": "14.0.7",
     "viem": "2.57.4",
     "zod": "4.6.7"
   },
