@@ -37,7 +37,7 @@ const defaults = {
     // every rule is handed, and the EIP-712 domain are all this chain. Named once, by id — a rule
     // does not carry a `chain` option, it reads this one.
     bucketChainId: 84532,
-    blocksPerBucket: 1800,
+    blocksPerBucket: 18000,
     voteExpiryBuckets: 720,
     // Who may vote: a boolean tree over rule refs. One rule is the wrapped leaf.
     gate: {

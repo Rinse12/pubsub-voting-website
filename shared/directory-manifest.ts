@@ -12,7 +12,7 @@ export const directoryManifest = {
         },
         "maxVotesPerAddress": 1,
         "bucketChainId": 84532,
-        "blocksPerBucket": 1800,
+        "blocksPerBucket": 18000,
         "voteExpiryBuckets": 720,
         "gate": {
             "rule": {
@@ -152,6 +152,10 @@ export const directoryManifest = {
         {
             "name": "/o/ - Auto directory (test)",
             "contestId": "5chan-dir-o-vote-test-1"
+        },
+        {
+            "name": "/oc/ - Original Content directory (test)",
+            "contestId": "5chan-dir-oc-vote-test-1"
         },
         {
             "name": "/out/ - Outdoors directory (test)",
